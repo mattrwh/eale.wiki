@@ -1,2 +1,1 @@
-The Void
-The tears in the fabric of space and time, residing at the center of the blights. It is generally agreed that they are the results of the Last Battle between Tharus and Orphgane. The voids give off a bright black light that seems to swallow the horizon and emblaze the stars above.
+The mysterious dark masses of power at the center of the blights. It is generally agreed that they are the results of the Last Battle between Tharus and Orphgane. The voids give off a bright black light that seems to swallow the horizon and emblaze the stars above.
