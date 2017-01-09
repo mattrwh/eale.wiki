@@ -1,22 +1,22 @@
 ------------------------------------------------------------------------------------------------------------------
 
-Prince A’mil of E’ale thrice damned us all
-Once for love, twice for power.
-From the void, twice the call
-Once for love, cold his tower.
+_Prince A’mil of E’ale thrice damned us all_
+_Once for love, twice for power._
+_From the void, twice the call_
+_Once for love, cold his tower._
 
-The Demon’s rise, lover’s demise
-A heart torn asunder.
-A godly lot, power wrought
-E’ale, torn asunder. 
+_The Demon’s rise, lover’s demise_
+_A heart torn asunder._
+_A godly lot, power wrought_
+_E’ale, torn asunder. _
 
-Sunder the land, sunder the sea
-Into the void, forever fall.
+_Sunder the land, sunder the sea_
+_Into the void, forever fall._
 
-Dark so bright, shed the light
-Thrice damned us all.
+_Dark so bright, shed the light_
+_Thrice damned us all._
 
-Prince A’mil of E’ale ~ children’s song, unknown origin
+**Prince A’mil of E’al**e ~ children’s song, unknown origin
 
 ----------------------------------------------------------------------------------------------------------
 
