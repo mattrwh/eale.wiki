@@ -1,6 +1,7 @@
 ------------------------------------------------------------------------------------------------------------------
 
 _Prince A’mil of E’ale thrice damned us all_
+
 _Once for love, twice for power._
 _From the void, twice the call_
 _Once for love, cold his tower._
