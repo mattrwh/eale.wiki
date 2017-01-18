@@ -1,3 +1,9 @@
+###Borhold
+main fortress city of the Bor Highlander Clan. Where the campaign begins.
+## Notes
+Inn where party stayed = The Drunken Goat
+Owner of Inn = Brenna (with her lovely assistant Garth)
+
 ###Fhys
 capital city of Elmar, home to The Great Library.
 
