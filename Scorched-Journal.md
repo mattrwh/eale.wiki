@@ -1,15 +1,17 @@
-Jyn 7th, 1823
-I have come across a map, by way of a travelling tinkerer of sorts, that apparently leads to some sort of ancient treasure. The man swore the treasure remained untouched, and that a worthy adventurer like myself need only reach out and take it. Yeah right... if only life were so simple. Either way, the map was not a great burden on my pruse, so I figure I can sell it in the next town for a good amount of profit. Then maybe I can throw that money into a good spot of land and finally have something impressive to my name before asking for the hand of my love, Marietta. My sweet, sweet Marietta. Its been raining for a few days now... hope it lets up. Thadius
+Jyn 7th, 1823. I have come across a map, by way of a travelling tinkerer of sorts, that apparently leads to some sort of ancient treasure. The man swore the treasure remained untouched, and that a worthy adventurer like myself need only reach out and take it. Yeah right... if only life were so simple. Either way, the map was not a great burden on my pruse, so I figure I can sell it in the next town for a good amount of profit. Then maybe I can throw that money into a good spot of land and finally have something impressive to my name before asking for the hand of my love, Marietta. My sweet, sweet Marietta. Its been raining for a few days now... hope it lets up. Thadius
 
 -------------------------------------------------------
-*Drawing labelled Ringtar Mountains*
--------------------------------------------------------
 
-Jyn 20th, 1823
-No luck selling that map, tried in several towns... and I wouldn't even think it worthy of mentioning, but I swear that there is something strange with this map. I've shown it to a few merchants and scholars, and none seem to be able to identify it as even a simple map. ITs as though only I can see its crudely drawn lines. One trader looked at it in disgust, one thought he was looking at a script for a play, and one almost had me arrested for attempting to sell him a blank piece of paper! Either I am mad or this map has chosen to reveal itself only to me. An interesting possibility, one that does not necessarily leave me all too excited... What sentience exists here, if any? Thadius
+Drawing labelled Ringtar Mountains
 
 -------------------------------------------------------
+
+Jyn 20th, 1823. No luck selling that map, tried in several towns... and I wouldn't even think it worthy of mentioning, but I swear that there is something strange with this map. I've shown it to a few merchants and scholars, and none seem to be able to identify it as even a simple map. ITs as though only I can see its crudely drawn lines. One trader looked at it in disgust, one thought he was looking at a script for a play, and one almost had me arrested for attempting to sell him a blank piece of paper! Either I am mad or this map has chosen to reveal itself only to me. An interesting possibility, one that does not necessarily leave me all too excited... What sentience exists here, if any? Thadius
+
+-------------------------------------------------------
+
 *drawing a flower girl*
+
 -------------------------------------------------------
 
 Amyl 17th, 1823
